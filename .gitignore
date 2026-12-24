@@ -1,0 +1,31 @@
+# ---------- 编译输出 ----------
+out/
+target/
+bin/
+*.class
+*.jar.tmp
+
+# ---------- IDE ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# ---------- 日志与临时文件 ----------
+*.log
+*.tmp
+*.bak
+~$*
+
+# ---------- 操作系统 ----------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- 本地敏感配置（使用 db.properties.example 作为模板） ----------
+db.properties
+src/main/resources/db.properties
